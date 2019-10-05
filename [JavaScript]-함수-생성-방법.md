@@ -15,6 +15,7 @@ function temp(){
 temp(); // print Function Declaration.
 ```
 일반적인 프로그래밍 언어의 함수 선언, 호출과 비슷하다.
+
 반드시 함수 이름을 명시해야 한다.
 
 ## 함수 표현식(Function Expression)
@@ -29,8 +30,13 @@ let temp = function() { console.log("Function Expression."); };
 
 temp(); // print Function Expression
 ```
-위의 코드는 function으로 표현한 익명 함수의 참조값을 temp라는 변수에 할당한 것이다. 해당 함수는 temp를 통해 호출할 수 있다.
-function으로 표현한 익명 함수에 이름을 붙일 수는 있으나 그 이름으로 함수를 호출하는 것은 불가능하다. (ReferenceError : not defined 발생)
+위의 코드는 function으로 표현한 익명 함수의 참조값을 temp라는 변수에 할당한 것이다.
+ 
+해당 함수는 temp를 통해 호출할 수 있다.
+
+function으로 표현한 익명 함수에 이름을 붙일 수는 있으나 
+
+그 이름으로 함수를 호출하는 것은 불가능하다. (ReferenceError : not defined 발생)
 
 ## 함수 생성자
 - new 키워드를 통해 Function 객체를 생성하는 방법이다.
@@ -40,6 +46,7 @@ let temp = new Function('x', 'y','return x+y');
 console.log(temp(1,2)); // print 3
 ```
 위 코드는 Function 객체를 생성해 temp에 저장하고 이를 호출한 것이다.
+
 함수 생성자에 관해서는 여기서 크게 다루지 않겠습니다. 
 
 ## 함수 선언 vs 함수 표현
