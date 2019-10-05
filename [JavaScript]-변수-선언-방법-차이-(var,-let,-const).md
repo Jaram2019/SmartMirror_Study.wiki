@@ -35,7 +35,9 @@ var temp = 'Hell World!';
 console.log(temp);
 ```
 동일한 이름을 가진 변수를 재선언해도 오류가 나지 않는다.
+
 이는 유연하다는 장점을 가지지만 재선언하면 안 되는 변수를 재선언해 버리는 문제가 있다.
+
 이 때문에 ES6부터는 새로운 변수 선언 방법이 제시되었다.
 
 ## let
@@ -49,6 +51,7 @@ for(let i=0;i<10;i++){
 console.log('After loop \'i\' is ',i); // Reference Error: i is not defined
 ```
 var로 변수를 선언했을 때와는 다르게 for 문이 끝난 후 i의 값을 출력했을 때 Reference Error를 출력한다.
+
 이는 let으로 선언한 i의 유효범위(scope)가 for 문 block 내부이기 때문이다.
 
 - 동일한 이름의 변수 재선언 불가능
@@ -65,10 +68,12 @@ console.log(temp);
 ## const
 - let과 동일하게 block 단위의 scope를 가진다.
 - 선언과 동시에 값 할당을 해야하며 변수의 재선언, 재할당이 불가능하다.(읽기 전용 상수)
+
 ```javascript
 const temp = 'CODE';
 temp = 'COODE'; // TypeError: Assignment to constant variable.
 ```
+
 let과 동일하게 재선언이 불가능하며, const 변수에 재할당 시에도 TypeError가 발생한다.
 
 **let과 const를 이용하면 좀 더 명확한 변수 선언이 가능하다.**
