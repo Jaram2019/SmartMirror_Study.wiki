@@ -9,16 +9,16 @@
 
 ```javascript
 console.log("temp : ", temp); // temp : undefined
-var temp = "Hoisting";
+var temp = "Hoisting"; // 정의 (선언 + 할당)
 console.log("Really? temp is ", temp); // Really? temp is Hoisting
 ```
 
 위에서 temp 변수는 첫 번째 출력 이후에 정의되었다. 이는 첫 번째 출력 시 temp가 선언되지 않았다는 오류가 출력되었어야 했다. 그러나 호이스팅이 발생해서 temp의 선언이 유효범위(위에서는 전역 컨텍스트) 최상위로 변경되면서 temp의 값은 undefined로 출력되었다. 호이스팅에 의해서 자바스크립트 엔진은 아래와 같이 인식한 것이다.
 
 ```javascript
-var temp;
+var temp; // 선언
 console.log("temp : ", temp); // temp : undefined
-temp = "Hoisting";
+temp = "Hoisting"; // 할당
 console.log("Really? temp is ", temp); // Really? temp is Hoisting
 ```
 
