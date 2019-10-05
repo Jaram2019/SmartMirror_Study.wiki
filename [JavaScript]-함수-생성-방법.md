@@ -2,7 +2,7 @@
 JavaScript에서는 세 가지 방식으로 함수를 정의할 수 있다.
 
 ## 함수 선언식(Function Declaration)
--function 이라는 키워드로 함수를 선언한다.
+- function 이라는 키워드로 함수를 선언한다.
 ```javascript
 // function 함수명(인자){
 //    내용
